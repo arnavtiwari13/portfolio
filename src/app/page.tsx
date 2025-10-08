@@ -276,6 +276,19 @@ export default function Home() {
       ],
     },
     {
+      id: "puzzleslide",
+      title: "PuzzleSlide",
+      category: "Web Application",
+      duration: "April 2025",
+      featured: true,
+      tags: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+      link: "https://puzzleslide.vercel.app/",
+      description: [
+        "Spearheaded the end-to-end development of PuzzleSlide, a dynamic and responsive sliding puzzle web application, utilizing a modern tech stack including Next.js, TypeScript, and Tailwind CSS to create a seamless user experience across all devices.",
+        "Engineered a highly interactive and visually appealing UI/UX with fluid animations using Framer Motion, while implementing performance optimization techniques like React.memo for efficient rendering and state management, resulting in a smooth, engaging gameplay.",
+      ],
+    },
+    {
       id: "joke-generator",
       title: "AI-Powered Joke Generator",
       category: "Full-Stack Web App",
@@ -315,11 +328,9 @@ export default function Home() {
       duration: "April 2025 - Present",
       location: "Remote",
       responsibilities: [
-        "Craft creative prompts that guide AI models to build web applications across various categories like social media platforms, games, and dashboards, ranging from simple requests to detailed technical specifications.",
-        "Evaluate and enhance AI-generated code by fixing build errors and runtime issues and transforming basic outputs into production-ready applications using TypeScript, Next.js, React, and Tailwind CSS.",
-        "Ensure design excellence by applying modern design trends and perfecting typography, color palettes, spacing, and responsive layouts to create visually stunning interfaces that match Fortune 500 company standards.",
-        "Maintain quality standards by reviewing other contributors' work, providing actionable feedback, and acting as a gatekeeper to ensure only the best, fully functional applications reach clients.",
-        "Help train AI models to become industry-leading front-end code generators while bridging the gap between human creativity and AI capability in building beautiful, functional web experiences.",
+        "Design creative prompts to guide AI models in generating diverse web applications, then refine and elevate AI-generated code by resolving technical issues and transforming basic outputs into production-ready solutions using modern technologies like TypeScript, Next.js, React, and Tailwind CSS.",
+        "Ensure Fortune 500-level design standards through meticulous attention to typography, color, spacing, and responsive layouts while maintaining quality control by reviewing peer contributions and training AI models to become industry-leading front-end code generators that bridge human creativity with AI capabilities.",
+        "Utilize Reinforcement Learning from Human Feedback (RLHF) to help machine learning models learn more efficiently Ensure models adhere to legal and ethical obligations (i.e., harmlessness, truthfulness, safety, etc.) Prompt engineering with various parameters and producing assessments of results Quality Assurance for other analysts' work (prompts, feedback, conversations, instruction-following, etc.)",
       ],
     },
     {
@@ -329,9 +340,10 @@ export default function Home() {
       duration: "Feb 2025 - May 2025",
       location: "Remote",
       responsibilities: [
-        "Developed and maintained multiple Python scripts for stocks processing and analysis, ensuring high efficiency and accuracy.",
-        "Collaborated with the team members to design and implement backtesting on Stocks, improving the accuracy of predictions by 25%.",
+        "Developed and maintained multiple Python scripts for stock processing and analysis, ensuring high efficiency and accuracy.",
+        "Collaborated with the team members to design and implement backtesting on stocks, improving the accuracy of predictions by 25%.",
         "Worked on integrating multiple APIs to fetch real-time stocks, enhancing the overall code efficiency.",
+        "Developed a fully optimized Racer strategy to automate complex options trading decisions using real-time market data, resulting in an 80% reduction in manual intervention and improved consistency.",
       ],
     },
     {
@@ -341,10 +353,8 @@ export default function Home() {
       duration: "Jun 2024 - Dec 2024",
       location: "Remote",
       responsibilities: [
-        "Architected and implemented full-stack educational management system using Python (Django) and React.js, resulting in 20% revenue growth through automation of examination workflows.",
-        "Designed and implemented a Social Auto Posting features especially LinkedIn auto-posting system to schedule and share posts automatically on the company's page.",
-        "Integrated AI-driven content generation to create engaging topics, detailed write-ups, and concise key points, making content creation faster and more efficient.",
-        "Spearheaded development of AI-powered content automation pipeline using Python, increasing social media engagement by 15% and reducing content creation time by 60%.",
+        "Developed and maintained scalable web applications using Python (Django) and React.js, automating critical educational processes like exam creation, admit card generation, and student ID card systems, resulting in a 20% improvement in operational efficiency and a 20% increase in company profits.",
+        "Engineered AI-driven automation solutions, including a LinkedIn auto-posting system and content generation tools, boosting engagement by 15%, streamlining administrative tasks, and reducing manual content creation time while ensuring high-quality deliverables. ",
       ],
     },
   ];
@@ -1861,7 +1871,7 @@ export default function Home() {
         className={`relative z-10 py-12 px-4 md:px-12 border-t ${borderClass} transition-colors duration-300`}
       >
         <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col md:flex-row justify-between items-center mb-12">
+          <div className="flex flex-col items-center text-center mb-12">
             <div className="mb-8 md:mb-0">
               <span className={`text-2xl font-bold ${gradientTextClass}`}>
                 Atul Gupta
@@ -1870,126 +1880,6 @@ export default function Home() {
                 Thank you for visiting my personal portfolio website. Connect
                 with me over socials.
               </p>
-            </div>
-
-            <div className="flex flex-col md:flex-row md:space-x-16 space-y-8 md:space-y-0">
-              <div>
-                <h4 className="font-semibold mb-4">Navigation</h4>
-                <ul className={`space-y-2 ${subtextClass}`}>
-                  <li>
-                    <button
-                      onClick={() => scrollToSection(homeRef)}
-                      className="hover:underline cursor-pointer"
-                    >
-                      Home
-                    </button>
-                  </li>
-                  <li>
-                    <button
-                      onClick={() => scrollToSection(aboutRef)}
-                      className="hover:underline cursor-pointer"
-                    >
-                      About
-                    </button>
-                  </li>
-                  <li>
-                    <button
-                      onClick={() => scrollToSection(skillsRef)}
-                      className="hover:underline cursor-pointer"
-                    >
-                      Skills
-                    </button>
-                  </li>
-                  <li>
-                    <button
-                      onClick={() => scrollToSection(projectsRef)}
-                      className="hover:underline cursor-pointer"
-                    >
-                      Projects
-                    </button>
-                  </li>
-                  <li>
-                    <button
-                      onClick={() => scrollToSection(experienceRef)}
-                      className="hover:underline cursor-pointer"
-                    >
-                      Experience
-                    </button>
-                  </li>
-                  <li>
-                    <button
-                      onClick={() => scrollToSection(servicesRef)}
-                      className="hover:underline cursor-pointer"
-                    >
-                      Services
-                    </button>
-                  </li>
-                  <li>
-                    <button
-                      onClick={() => scrollToSection(contactRef)}
-                      className="hover:underline cursor-pointer"
-                    >
-                      Contact
-                    </button>
-                  </li>
-                </ul>
-              </div>
-
-              <div>
-                <h4 className="font-semibold mb-4">Social</h4>
-                <ul className={`space-y-2 ${subtextClass}`}>
-                  <li>
-                    <a
-                      href="https://www.linkedin.com/in/atulguptag"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:underline cursor-pointer"
-                    >
-                      LinkedIn
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.youtube.com/@atulgupta-g/?sub_confirmation=1"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:underline cursor-pointer"
-                    >
-                      YouTube
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.instagram.com/itsatulguptag/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:underline cursor-pointer"
-                    >
-                      Instagram
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.facebook.com/itsatulguptag/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:underline cursor-pointer"
-                    >
-                      Facebook
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://github.com/atulguptag"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:underline cursor-pointer"
-                    >
-                      GitHub
-                    </a>
-                  </li>
-                </ul>
-              </div>
             </div>
           </div>
 
