@@ -323,8 +323,8 @@ export default function Home() {
   const experiences: Experience[] = [
     {
       id: "outlier",
-      title: "AI Frontend Engineer",
-      company: "Outlier.ai",
+      title: "Generative AI Engineer",
+      company: "Outlier.ai (Contractor)",
       duration: "April 2025 - Present",
       location: "Remote",
       responsibilities: [
