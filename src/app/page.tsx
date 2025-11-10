@@ -1006,7 +1006,7 @@ export default function Home() {
               </motion.button>
 
               <motion.a
-                href="https://drive.google.com/your-resume-link"
+                href="https://drive.google.com/file/d/1k2Dp4Q6Q8gmu1-y-mK_JEsrGejs9Ws_U/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{
@@ -1016,10 +1016,6 @@ export default function Home() {
                     : "rgba(0,0,0,0.1)",
                 }}
                 whileTap={{ scale: 0.95 }}
-                onClick={(e) => {
-                  e.preventDefault();
-                  showToast("Resume download coming soon!");
-                }}
                 className={`flex cursor-pointer items-center justify-center space-x-2 ${
                   darkMode
                     ? "bg-pink-600/20 text-pink-400 border border-pink-600/30"
